@@ -11,7 +11,7 @@ const connectDB = async () => {
       await mongoose.connect(mongoUri, {
         serverSelectionTimeoutMS: 4000,
       });
-      console.log('MongoDB Connected successfully to:', mongoUri);
+      console.log('MongoDB Connected successfully');
       return;
     }
 
@@ -21,7 +21,7 @@ const connectDB = async () => {
     memoryServer = await MongoMemoryServer.create();
     const inMemoryUri = memoryServer.getUri();
     await mongoose.connect(inMemoryUri);
-    console.log('MongoDB in-memory database connected successfully:', inMemoryUri);
+    console.log('MongoDB in-memory database connected successfully');
   } catch (error) {
     console.error('Database connection error:', error.message);
   }
