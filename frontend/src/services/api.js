@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '', // Uses Vite proxy in development
+  baseURL: 'https://cybercrime-complaint-fir-assistance.onrender.com',
   timeout: 30000,
   headers: {
     'Content-Type': 'application/json',
